@@ -23,3 +23,20 @@ avgRating:4.5
 previewImage: image.png},
 2: {}
 }`
+
+## Reviews Slice of State 
+`reviews: { 
+1: { 
+id:1
+userId:3
+spotId:1
+review:"A gorgeous house with beautiful trees"
+stars:5
+createdAt:"2023-07-17T11:09:13.109Z"
+updatedAt: "2023-07-17T11:09:13.109Z",
+user: {},
+ReviewImages: []
+},
+2: {
+}
+}`
