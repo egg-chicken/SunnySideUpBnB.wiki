@@ -10,5 +10,5 @@
 `/spots/new`
 ## Update spot
 `/spots/:id/edit`
-##Spot details page
+## Spot details page
 `/spots/:id`
