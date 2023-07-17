@@ -3,7 +3,7 @@
 user: {}
 }`
 
-#Spot slice of State 
+## Spot slice of State 
 `spot: {
 1: {
 id:1
